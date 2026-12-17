@@ -72,6 +72,7 @@ batslib_count_lines() {
 }
 
 batslib_is_single_line() {
+  local string
   for string in "$@"; do
     (( $(batslib_count_lines "$string") > 1 )) && return 1
   done
