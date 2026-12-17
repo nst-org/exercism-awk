@@ -63,7 +63,8 @@ bats
 This works locally with `bats`, but **not** in the Exercism online editor.
 ```
 
-When running tests, `bats` captures both stdout and stderr for comparison with the expected output.
+
+By default, `bats` captures stdout and stderr together when using `run`. With `run --separate-stderr`, they can be captured separately.
 If you print debug messages to stdout or stderr, they will be included in the captured output and may cause the test to fail.
 
 To print debug information without affecting the test results, `bats` provides file descriptor **3** for this purpose.
