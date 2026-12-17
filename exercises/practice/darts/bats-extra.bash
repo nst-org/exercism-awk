@@ -1,3 +1,4 @@
+# Usage example: assert_equal "$output" "800" compares actual output with the expected value.
 # This is the source code for bats-support and bats-assert, concatenated
 # * https://github.com/bats-core/bats-support
 # * https://github.com/bats-core/bats-assert
