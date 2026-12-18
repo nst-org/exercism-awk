@@ -3,6 +3,10 @@
 # * https://github.com/bats-core/bats-assert
 #
 # Comments have been removed to save space. See the git repos for full source code.
+#
+# How it's used: each exercise's test file loads this with `load bats-extra`
+# (see line 2 of test-grains.bats). That's where helpers like assert_success
+# and assert_output come from. You don't need to edit this file to solve the exercise.
 
 ############################################################
 #
