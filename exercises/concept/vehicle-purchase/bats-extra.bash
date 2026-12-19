@@ -19,7 +19,7 @@
 # along with this software. If not, see
 # <http://creativecommons.org/publicdomain/zero/1.0/>.
 #
-
+# Fail the current test with an optional error message and return status 1.
 fail() {
   (( $# == 0 )) && batslib_err || batslib_err "$@"
   return 1
