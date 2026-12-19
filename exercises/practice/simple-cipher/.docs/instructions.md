@@ -1,7 +1,7 @@
 # Instructions
 
 Create an implementation of the [Vigenère cipher][wiki].
-The Vigenère cipher is a simple substitution cipher.
+The Vigenère cipher is a polyalphabetic substitution cipher.
 
 ## Cipher terminology
 
