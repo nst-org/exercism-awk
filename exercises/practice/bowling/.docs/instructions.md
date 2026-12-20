@@ -8,7 +8,7 @@ Write code to keep track of the score of a game of bowling.
 ## Scoring Bowling
 
 The game consists of 10 frames.
-A frame is composed of one or two ball throws with 10 pins standing at frame initialization.
+Frames 1-9 have one or two ball throws, with 10 pins standing at frame initialization. The 10th frame may include fill balls, as described below.
 There are three cases for the tabulation of a frame.
 
 - An open frame is where a score of less than 10 is recorded for the frame.
