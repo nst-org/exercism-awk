@@ -88,3 +88,4 @@ Print the records of the input file with **invalid** home directories.
 ## 4. Print the valid users who use bash
 
 Print the records where the home directory is valid **and** the login shell is `bash`.
+For example, `john:x:1001:1001:John Doe:/home/john:/bin/bash` is valid and uses bash, so print that record.
